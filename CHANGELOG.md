@@ -1,5 +1,13 @@
 # Editions
 
+## TapChoir · Edition 2
+
+Updated features
+
+- **Viewing sessions** — Pairs a mobile screen with a computer for a temporary viewing session.
+- **Experimental broadcast** — Pairs a shared mobile screen with optional sound during a short trial.
+- **Mobile broadcast app** — Explores sharing a screen through the recording tools built into a mobile device.
+
 ## TapChoir · Edition 1
 
 Included features

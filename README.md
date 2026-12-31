@@ -2,9 +2,9 @@
 
 An experimental toolkit for screen sharing and organizing groups of mobile devices.
 
-## Edition 1
+## Edition 2
 
-Practice grid · Viewing sessions · Experimental broadcast · Desktop launcher · Mobile broadcast app · Cable preview · Pocket viewer · Device rack
+Viewing sessions · Experimental broadcast · Mobile broadcast app
 
 ## Features
 

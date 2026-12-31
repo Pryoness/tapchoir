@@ -2,4 +2,4 @@
 
 Pairs a mobile screen with a computer for a temporary viewing session.
 
-Last updated in edition 1.
+Last updated in edition 2.
