@@ -2,4 +2,4 @@
 
 Uses sample screens to explore layouts, picture quality and sound controls.
 
-Last updated in edition 1.
+Last updated in edition 3.

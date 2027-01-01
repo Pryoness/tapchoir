@@ -1,5 +1,11 @@
 # Editions
 
+## TapChoir · Edition 3
+
+Updated features
+
+- **Practice grid** — Uses sample screens to explore layouts, picture quality and sound controls.
+
 ## TapChoir · Edition 2
 
 Updated features
