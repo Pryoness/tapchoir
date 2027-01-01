@@ -2,9 +2,9 @@
 
 An experimental toolkit for screen sharing and organizing groups of mobile devices.
 
-## Edition 3
+## Edition 4
 
-Practice grid
+Viewing sessions · Experimental broadcast · Mobile broadcast app
 
 ## Features
 
