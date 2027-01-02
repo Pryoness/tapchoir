@@ -2,9 +2,9 @@
 
 An experimental toolkit for screen sharing and organizing groups of mobile devices.
 
-## Edition 4
+## Edition 5
 
-Viewing sessions · Experimental broadcast · Mobile broadcast app
+Device rack
 
 ## Features
 

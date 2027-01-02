@@ -1,5 +1,11 @@
 # Editions
 
+## TapChoir · Edition 5
+
+Updated features
+
+- **Device rack** — Combines airflow, cable routing and charging space in a compact rack design.
+
 ## TapChoir · Edition 4
 
 Updated features
